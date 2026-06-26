@@ -21,6 +21,7 @@ class AppTheme {
         color: AppColors.textDark,
         fontSize: 20,
         fontWeight: FontWeight.bold,
+        fontFamily: 'Roboto',
       ),
     ),
     elevatedButtonTheme: ElevatedButtonThemeData(
@@ -34,19 +35,20 @@ class AppTheme {
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: Colors.white,
+      fillColor: AppColors.surfaceWarm,
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(14),
         borderSide: BorderSide.none,
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
-        borderSide: BorderSide(color: Colors.grey.shade200),
+        borderRadius: BorderRadius.circular(14),
+        borderSide: const BorderSide(color: Color(0xFFE0D0BC)),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(14),
         borderSide: const BorderSide(color: AppColors.primary, width: 2),
       ),
+      labelStyle: const TextStyle(color: AppColors.textMuted),
     ),
   );
 }

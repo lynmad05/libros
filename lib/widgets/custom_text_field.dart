@@ -25,9 +25,11 @@ class CustomTextField extends StatelessWidget {
         controller: controller,
         keyboardType: keyboardType,
         validator: validator,
+        style: const TextStyle(color: AppColors.textDark),
         decoration: InputDecoration(
           labelText: label,
-          prefixIcon: Icon(icon, color: AppColors.primary),
+          prefixIcon: Icon(icon, color: AppColors.primary, size: 20),
+          labelStyle: const TextStyle(color: AppColors.textMuted),
         ),
       ),
     );
